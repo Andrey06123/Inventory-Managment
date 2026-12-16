@@ -28,7 +28,7 @@ public class OrderLineRequest
     [Range(1, int.MaxValue, ErrorMessage = "Please choose a product.")]
     public int ProductId { get; set; }
 
-    [Range(1, 10_000)]
+    [Range(1, 10_000, ErrorMessage = "Quantity must be between 1 and 10000.")]
     public int Quantity { get; set; }
 }
 
