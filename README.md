@@ -1,5 +1,7 @@
 # Stockroom – Inventory & Order System
 
+[![Tests](https://github.com/Andrey06123/Inventory-Managment/actions/workflows/tests.yml/badge.svg)](https://github.com/Andrey06123/Inventory-Managment/actions/workflows/tests.yml)
+
 A small inventory and order management app. ASP.NET Core Web API with PostgreSQL on the back end and a plain HTML/CSS/JS front end served from `wwwroot`.
 
 ![Dashboard](docs/screenshots/dashboard.png)
