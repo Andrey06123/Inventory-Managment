@@ -24,6 +24,7 @@ public class AppDbContext : DbContext
             e.Property(p => p.Price).HasPrecision(18, 2);
             e.HasIndex(p => p.Sku).IsUnique();
             e.HasIndex(p => p.Category);
+            e.ToTable(t => t.HasCheckConstraint("CK_Products_StockQuantity", "\"StockQuantity\" >= 0"));
 
             // Npgsql maps a uint row version to xmin. Other providers (SQLite in tests)
             // have no such column, so there it is just a plain concurrency token.
